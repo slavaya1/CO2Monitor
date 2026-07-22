@@ -1,0 +1,23 @@
+# Auto-detect text files and normalize line endings
+* text=auto
+
+# C++ source
+*.cpp text
+*.h text
+*.hpp text
+*.c text
+
+# Web
+*.html text
+*.css text
+*.js text
+
+# Config
+*.ini text
+*.json text
+*.txt text
+*.md text
+*.yml text
+*.yaml text
+*.gitignore text
+*.gitattributes text
